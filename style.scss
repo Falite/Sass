@@ -4,19 +4,19 @@
     background: #48D1CC;
     color: #242424;
     width: 200px;
+    &-round {
+      border-radius: 30px;
+    }
+    &-orange {
+      background: #e67e22;
+    }
 }
 
 
-.btn-round {
-  border-radius: 30px;
-}
+
 
 .wide {
   width: 400px;
-}
-
-.btn-orange {
-  background: #e67e22;
 }
 
 #carapuce {
@@ -28,13 +28,6 @@
 
  
 
-#carapuce.biker {
-
-background-image: url("https://risibank.fr/cache/medias/0/10/1026/102649/full.png");
-  background-size: cover;
-
-}
-
 .navbar {
 
   display: flex;
@@ -45,14 +38,16 @@ background-image: url("https://risibank.fr/cache/medias/0/10/1026/102649/full.pn
 
   justify-content: space-between;
 
+  &__link {
+    margin-left: 30px;
+    color: #242424;
+    text-decoration: none;
+    &--purple {
+      color: #9b59b6;
+    }
+  }
+
 }
 
-.navbar__link {
-  margin-left: 30px;
-  color: #242424;
-  text-decoration: none;
-}
 
-.navbar__link--purple {
-    color: #9b59b6;
-}
+
