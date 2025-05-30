@@ -1,18 +1,101 @@
-/* Error: Undefined variable.
- *   ,
- * 5 |   text-shadow: 2px 2px 4px darken($title-color, 20%);
- *   |                                   ^^^^^^^^^^^^
- *   '
- *   style.scss 5:35  title-shadow()
- *   style.scss 18:3  root stylesheet */
-
-body::before {
-  font-family: "Source Code Pro", "SF Mono", Monaco, Inconsolata, "Fira Mono",
-      "Droid Sans Mono", monospace, monospace;
-  white-space: pre;
-  display: block;
-  padding: 1em;
-  margin-bottom: 1em;
-  border-bottom: 2px solid black;
-  content: "Error: Undefined variable.\a   \2577 \a 5 \2502    text-shadow: 2px 2px 4px darken($title-color, 20%);\a   \2502                                    ^^^^^^^^^^^^\a   \2575 \a   style.scss 5:35  title-shadow()\a   style.scss 18:3  root stylesheet";
+@charset "UTF-8";
+body {
+  font-family: Arial, sans-serif;
 }
+
+.title__btn {
+  color: #3498db;
+  font-size: 24px;
+  text-align: center;
+  margin: 20px 0;
+  text-shadow: 2px 2px 4px rgb(25.4560669456, 96.1673640167, 143.5439330544);
+}
+
+.btn {
+  padding: 15px;
+  border: none;
+  background: #48D1CC;
+  color: #242424;
+  width: 200px;
+}
+.btn-round {
+  border-radius: 30px;
+}
+.btn-orange {
+  background: #e67e22;
+}
+
+.wide {
+  width: 400px;
+}
+
+#carapuce {
+  background-image: url("https://www.pokepedia.fr/images/c/cc/Carapuce-RFVF.png");
+  background-size: cover;
+  width: 200px;
+  height: 200px;
+}
+
+.navbar {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+.navbar__link {
+  margin-left: 30px;
+  color: #242424;
+  text-decoration: none;
+}
+.navbar__link--purple {
+  color: #9b59b6;
+}
+@media screen and (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+  }
+  .navbar__link {
+    margin: 10px 0;
+  }
+}
+
+.intro {
+  background-color: #f0f0f0;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: justify;
+  margin: 20px auto;
+}
+.intro__title {
+  color: #3498db;
+  text-shadow: 2px 2px 4px rgb(25.4560669456, 96.1673640167, 143.5439330544);
+}
+.intro__content {
+  color: #34495e;
+}
+.intro__content--carapuce {
+  color: #3498db;
+  font-weight: bold;
+}
+
+.capacités {
+  background-color: #f0f0f0;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: justify;
+  margin: 20px auto;
+}
+.capacités__title {
+  color: #3498db;
+  text-shadow: 2px 2px 4px rgb(25.4560669456, 96.1673640167, 143.5439330544);
+}
+.capacités__list {
+  list-style-type: none;
+  padding: 0;
+}
+.capacités__list__item {
+  color: #34495e;
+  margin: 10px 0;
+}
+
+/*# sourceMappingURL=style.css.map */
